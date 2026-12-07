@@ -66,21 +66,24 @@
 //         Stack (used in primitives )
 //         Heap (used in non primitives )
 //         */
+
+
 // let myYname= "atharva-pawar"
 // let anothername = myYname
 // anothername = "pawar-atharva"
 
 // console.log(anothername);
 
-let user1 = {
+// let user1 = {
 
-    email: "pawar@gmail.com",
-    upiId: "6868"
-}
+//     email: "pawar@gmail.com",
+//     upiId: "6868"
+// }
 
-let user2 = user1 
-user2.email = "tajane@google.com"
+// let user2 = user1 
+// user2.email = "tajane@google.com"
 
-console.log(user1.email)
+// console.log(user1.email)
 
-console.log(user2.email)
+// console.log(user2.email)
+
